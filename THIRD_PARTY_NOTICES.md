@@ -37,3 +37,7 @@ AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
 LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
 OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
+
+## Technology badges
+
+`assets/badges/*.svg` were generated with [Shields.io](https://shields.io) (CC0) and use icons from [Simple Icons](https://simpleicons.org) (CC0). Brand names and logos belong to their owners.
