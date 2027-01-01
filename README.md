@@ -17,7 +17,3 @@
 ### What I use most
 
 <img src="./assets/badges/go.svg" alt="Go" height="28"> <img src="./assets/badges/rust.svg" alt="Rust" height="28"> <img src="./assets/badges/python.svg" alt="Python" height="28"> <img src="./assets/badges/typescript.svg" alt="TypeScript" height="28"> <img src="./assets/badges/csharp.svg" alt="C#" height="28"> <img src="./assets/badges/bash.svg" alt="Bash" height="28"> <img src="./assets/badges/linux.svg" alt="Linux" height="28"> <img src="./assets/badges/docker.svg" alt="Docker" height="28"> <img src="./assets/badges/postgresql.svg" alt="PostgreSQL" height="28"> <img src="./assets/badges/traefik.svg" alt="Traefik" height="28"> <img src="./assets/badges/cloudflare.svg" alt="Cloudflare" height="28"> <img src="./assets/badges/pterodactyl.svg" alt="Pterodactyl" height="28">
-
-Need a hand with a server or a backend? I'm at [vitrine.bar](https://vitrine.bar/).
-
-<sub>Arpent is unofficial and not affiliated with Facepunch.</sub>
