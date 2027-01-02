@@ -1,6 +1,6 @@
 <picture><source media="(max-width: 600px)" srcset="./assets/header-m.webp"><img src="./assets/header.webp" alt="Hi, I'm Breeze. I run game servers and make the tools I was missing." width="100%"></picture>
 
-<a href="https://github.com/BreezeDelegate/arpent-rust-editor"><picture><source media="(max-width: 600px)" srcset="./assets/arpent-m.webp"><img src="./assets/arpent.webp" alt="Arpent: a map editor for Rust. Build with the mouse, or ask Claude." width="100%"></picture></a>
+<a href="https://github.com/BreezeDelegate/arpent-rust-editor"><picture><source media="(max-width: 600px)" srcset="./assets/arpent-m.webp"><img src="./assets/arpent.webp" alt="Arpent: a map editor for Rust, for the mouse or for Claude. Beta opening soon." width="100%"></picture></a>
 
 <a href="https://github.com/BreezeDelegate/wisp-mcp"><picture><source media="(max-width: 600px)" srcset="./assets/wisp-mcp-m.webp"><img src="./assets/wisp-mcp.webp" alt="Wisp MCP: talk to your game server from Claude." width="100%"></picture></a>
 
